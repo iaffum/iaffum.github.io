@@ -47,11 +47,6 @@ When I'm not working with data, I enjoy creating content, learning new tools, me
   <img src="https://img.shields.io/badge/Tableau-Biginer-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau Skill Badge">
 </p>
 
-#### Programming & Automation
-<p>
-  <img src="https://img.shields.io/badge/Python-Biginer-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
-</p>
-
 #### Business Intelligence & Analytics
 <p>
   <img src="https://img.shields.io/badge/A%2FB%20Testing-Experienced-FF6B6B?style=flat" alt="A/B Testing Skill Badge">
