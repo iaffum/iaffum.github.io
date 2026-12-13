@@ -13,13 +13,13 @@
 </p>
 
 ## 🚀 About Me 
-I am a data and Business Intelligence Analyst with hands-on experience in transforming raw data into actionable insights that drive smarter business decisions. With a strong academic foundation; a Bachelor of Education in Mathematics and an MSc in Business Analytics — Leveraging tools like Microsoft Excel, MySQL, Power BI, and Alteryx, I bring a unique blend of analytical rigour and the ability to communicate complex findings in a clear, accessible way.
+I am a data and Business Intelligence Analyst with hands-on experience in transforming raw data into actionable insights that drive smarter business decisions. With a strong academic foundation; a Bachelor of Education in Mathematics and an MSc in Business Analytics — Leveraging tools like Microsoft Excel, SQL, and Power BI. I bring a unique blend of analytical rigour and the ability to communicate complex findings in a clear, accessible way.
 
 My background in mathematics sharpens my approach to problem-solving, while my postgraduate training in business analytics equips me to align data strategies with real organisational goals. I am passionate about turning numbers into narratives that empower teams and stakeholders to act with confidence.
 
 Whether designing interactive dashboards, building data models, or uncovering trends hidden in large datasets, I am committed to delivering work that is not just technically sound, but genuinely impactful.  I value honesty, integrity and believe in leading by example.
 
-When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating content, hiking, mentoring others, etc.]. I love the "aha!" moment when data reveals something new and useful.
+When I'm not working with data, I enjoy creating content, learning new tools, mentoring others, etc. I love the "aha!" moment when data reveals something new and useful.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://your-username.github.io/)
@@ -31,6 +31,7 @@ When I'm not working with data, I enjoy [Your Hobby or Passion, e.g., creating c
 ## 🌱 Currently Learning 
 
 - Python
+- Oracle SQL
 
 
 ## 🛠️ Technical Skillset
