@@ -12,7 +12,7 @@
   <a href="mailto:your.iaffum17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
-## 🚀 About Me 
+## About Me 
 I am a data and Business Intelligence Analyst with hands-on experience in transforming raw data into actionable insights that drive smarter business decisions. With a strong academic foundation; a Bachelor of Education in Mathematics and an MSc in Business Analytics — Leveraging tools like Microsoft Excel, SQL, and Power BI. I bring a unique blend of analytical rigour and the ability to communicate complex findings in a clear, accessible way.
 
 My background in mathematics sharpens my approach to problem-solving, while my postgraduate training in business analytics equips me to align data strategies with real organisational goals. I am passionate about turning numbers into narratives that empower teams and stakeholders to act with confidence.
@@ -28,13 +28,13 @@ When I'm not working with data, I enjoy creating content, learning new tools, me
 
 - **Project:** A & B testing for an E-commence company using Power BI. 
 
-## 🌱 Currently Learning 
+## Currently Learning 
 
 - Python
 - Oracle SQL
 
 
-## 🛠️ Technical Skillset
+## Technical Skillset
 
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 
@@ -60,4 +60,5 @@ When I'm not working with data, I enjoy creating content, learning new tools, me
   <img src="https://img.shields.io/badge/KPI%20Development-Intermidiate-96CEB4?style=flat" alt="KPI Development Skill Badge">
 </p>
 
-### Projects
+
+## Projects
