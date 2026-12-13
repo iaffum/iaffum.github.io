@@ -59,3 +59,5 @@ When I'm not working with data, I enjoy creating content, learning new tools, me
   <img src="https://img.shields.io/badge/Attrition%20Analysis-Intermediate-45B7D1?style=flat" alt="Predictive Modeling Skill Badge">
   <img src="https://img.shields.io/badge/KPI%20Development-Intermidiate-96CEB4?style=flat" alt="KPI Development Skill Badge">
 </p>
+
+### Projects
